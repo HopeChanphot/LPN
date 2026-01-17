@@ -1,0 +1,46 @@
+# ==== Android build outputs ====
+**/build/
+*.apk
+*.ap_
+*.aab
+outputs/
+captures/
+.output-metadata.json
+
+# ==== Gradle (optional: remove these 4 lines if you want wrapper in repo) ====
+gradle/
+gradlew
+gradlew.bat
+.gradle/
+
+# ==== Android Studio / IntelliJ ====
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# ==== Local configuration ====
+local.properties
+.gradle/
+*.log
+
+# ==== Assets / libs (exclude to avoid big files) ====
+app/libs/
+**/libs/
+*.jar
+*.aar
+
+# ==== Keystore & secrets ====
+*.jks
+*.keystore
+*.pem
+*.p12
+
+# ==== Misc ====
+.DS_Store
+Thumbs.db
+*.hprof
+
+# Gradle caches
+caches/
+**/caches/

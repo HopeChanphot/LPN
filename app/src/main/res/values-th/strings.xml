@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <string name="app_name">>LPNPrintApp</string>
+    <string name="date">วันที่</string>
+    <string name="open">Open</string>
+    <string name="close">ปิด</string>
+
+    <string name="master">Master</string>
+    <string name="total_items">รายการทั้งหมด</string>
+    <string name="total_qty">ปริมาณรวม</string>
+    <string name="update_date">วันที่อัพเดท</string>
+    <string name="transaction">ผลการตรวจนับ</string>
+    <string name="new_item">ไอเท็มใหม่</string>
+    <string name="last_date">วันที่สแกนล่าสุด</string>
+    <string name="change_lan">เปลี่ยนภาษา</string>
+    <string name="item_code">รหัสรายการ</string>
+
+    <!--<Drawer Menu Setting>-->
+    <string name="input">นำเข้า</string>
+    <string name="scan">การสแกน</string>
+    <string name="export">ส่งออก</string>
+    <string name="search">ค้นหา</string>
+    <string name="language">เปลี่ยนภาษา</string>
+    <string name="clear">ลบผลการตรวจนับ</string>
+    <string name="exit">ออกจากโปรแกรม</string>
+    <string name="branch">Branch</string>
+
+
+    <!--<Drawer Menu Setting>-->
+    <string name="location">ที่ตั้ง</string>
+    <string name="item">รายการ</string>
+    <string name="qty">จำนวน</string>
+
+    <!--<Drawer Menu Setting>-->
+    <string name="barcode">รหัส</string>
+    <string name="description">รายละเอียด</string>
+
+    <!--<Bottom Nav Bar>-->
+    <string name="edit">แก้ไข</string>
+    <string name="delete">ลบ</string>
+    <string name="close1">เลิก</string>
+
+    <!--<Are you sure?>-->
+    <string name="sure">คุณแน่ใจไหม</string>
+
+    <!--<All information is required>-->
+    <string name="info">ต้องการข้อมูลทั้งหมด</string>
+
+    <!--<Please Open Master File>-->
+    <string name="open_master">เลือกไฟล์หลัก</string>
+
+
+    <!--<Choose Language>-->
+    <string name="c_language">เลือกภาษา</string>
+    <string name="english">อังกฤษ</string>
+    <string name="thai">ไทย</string>
+    <string name="myanmar">พม่า</string>
+
+    <!--<Choose Database>-->
+    <string name="c_data">เลือกฐานข้อมูล</string>
+    <string name="master1">ไฟล์หลัก</string>
+    <string name="tran">ผลการตรวจนับ</string>
+    <string name="all">ทั้งหมด</string>
+
+
+
+</resources>

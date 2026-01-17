@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/border_style"
+        android:orientation="horizontal">
+
+        <TextView android:layout_width="80dp"
+            android:hint="99/99/9999"
+            android:id="@+id/summery_date"
+            android:paddingLeft="5dp"
+            android:gravity="center_vertical|left"
+            android:textSize="14sp"
+            android:textColor="@color/md_black"
+            android:layout_height="@dimen/_40sdp"/>
+        <TextView android:layout_width="100dp"
+            android:id="@+id/summery_branch"
+            android:hint="FOOD SHELF"
+            android:textSize="14sp"
+            android:paddingLeft="5dp"
+            android:gravity="center_vertical|left"
+            android:layout_height="@dimen/_40sdp"/>
+        <TextView android:layout_width="100dp"
+            android:hint="1000"
+            android:id="@+id/summery_location"
+            android:paddingLeft="5dp"
+            android:textSize="14sp"
+            android:gravity="center_vertical|left"
+            android:layout_height="@dimen/_40sdp"/>
+        <TextView android:layout_width="80dp"
+            android:hint="10000"
+            android:id="@+id/summery_item"
+            android:paddingLeft="5dp"
+            android:gravity="center_vertical|left"
+            android:textSize="14sp"
+            android:layout_height="@dimen/_40sdp"
+            android:width="0dp"/>
+        <TextView android:layout_width="80dp"
+            android:hint="10000"
+            android:id="@+id/summery_qty"
+            android:paddingLeft="5dp"
+            android:gravity="center_vertical|left"
+            android:textSize="14sp"
+            android:layout_height="@dimen/_40sdp"
+            android:width="0dp"/>
+
+        <Button
+            android:id="@+id/btn_delete2"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_gravity="center_horizontal|center_vertical"
+            android:layout_marginLeft="0dp"
+            android:layout_weight="1"
+            android:background="@drawable/ic_delete"
+            android:gravity="center_vertical|center_horizontal"
+            android:padding="3dp" />
+    </LinearLayout>
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="2dp"
+        android:background="@color/md_blue_100"/>
+</LinearLayout>
+

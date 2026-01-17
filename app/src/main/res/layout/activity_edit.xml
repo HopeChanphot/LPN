@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical" android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+
+    <TextView
+        android:layout_width="@dimen/_100sdp"
+        android:layout_height="@dimen/_50sdp"
+        android:text="Stock Edit"
+        android:textColor="@color/md_black"
+        android:textSize="@dimen/_20sdp"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="@dimen/_10sdp"
+        android:textAlignment="center"
+        android:gravity="center"
+        android:layout_marginBottom="@dimen/_10sdp">
+
+    </TextView>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="5dp"
+        android:text="Barcode :"
+        android:textSize="@dimen/_16sdp">
+    </TextView>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:textStyle="bold"
+        android:id="@+id/txt_br"
+        android:textSize="@dimen/_16sdp">
+    </TextView>
+
+    <TextView
+        android:layout_marginTop="@dimen/_7sdp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="5dp"
+        android:text="Itemcode :"
+        android:textSize="@dimen/_16sdp">
+    </TextView>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:textStyle="bold"
+        android:id="@+id/txt_ic"
+        android:textSize="@dimen/_15sdp">
+    </TextView>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Product Name :"
+        android:layout_marginStart="5dp"
+        android:layout_marginTop="@dimen/_7sdp"
+        android:textSize="@dimen/_16sdp">
+    </TextView>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:id="@+id/edt_nm"
+        android:singleLine="true"
+        android:layout_marginStart="5dp"
+        android:layout_marginEnd="5dp"
+        android:textStyle="bold"
+        android:textSize="@dimen/_16sdp">
+    </TextView>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="@dimen/_16sdp"
+        android:layout_marginStart="5dp"
+        android:layout_marginTop="@dimen/_7sdp"
+        android:text="Price : ">
+    </TextView>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="5dp"
+        android:id="@+id/edt_pr"
+        android:textStyle="bold"
+        android:textSize="@dimen/_16sdp">
+    </TextView>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="@dimen/_16sdp"
+        android:layout_marginStart="5dp"
+        android:layout_marginTop="@dimen/_7sdp"
+        android:text="Quantity :">
+    </TextView>
+
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/edt_quantity"
+        android:textSize="@dimen/_16sdp"
+        android:layout_marginStart="5dp"
+        android:layout_marginEnd="5dp"
+        android:singleLine="true"
+        android:textStyle="bold">
+    </EditText>
+
+    <Button
+        android:layout_width="@dimen/_100sdp"
+        android:layout_height="@dimen/_50sdp"
+        android:textSize="@dimen/_15sdp"
+        android:layout_marginTop="@dimen/_10sdp"
+        android:text="Update"
+        android:backgroundTint="@color/md_green_500"
+        android:layout_gravity="center_horizontal"
+        android:id="@+id/btn_edt_save">
+    </Button>
+
+
+
+
+
+</LinearLayout>

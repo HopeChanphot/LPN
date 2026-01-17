@@ -1,0 +1,123 @@
+plugins {
+    id 'com.android.application'
+    id 'org.jetbrains.kotlin.android'
+}
+
+android {
+    namespace 'com.example.LPN'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.LPN"
+        minSdk 26
+        targetSdk 34
+        versionCode 3
+        versionName "1.0.0"
+
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_11
+        targetCompatibility "11"
+    }
+    kotlinOptions {
+        jvmTarget = '1.8'
+    }
+}
+
+//android {
+//    compileSdk 33
+//    buildToolsVersion "29.0.0"
+//    defaultConfig {
+//        applicationId "com.stock_count"
+//        minSdkVersion 26
+//        targetSdk 33
+//        versionCode 1
+//        versionName "1.0.2"
+//        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+//        multiDexEnabled true
+//    }
+//
+//    compileOptions {
+//        sourceCompatibility JavaVersion.VERSION_1_8
+//        targetCompatibility JavaVersion.VERSION_1_8
+//    }
+//    kotlinOptions {
+//        jvmTarget = JavaVersion.VERSION_1_8
+//    }
+//    buildTypes {
+//        debug {
+//            buildConfigField "String", "URL_SEARCH", "\"https://dev-search.example.com\""
+//            // etc.
+//        }
+//        release {
+//            buildConfigField "String", "URL_SEARCH", "\"https://search.example.com\""
+//            // etc.
+//        }
+//    }
+//}
+
+dependencies {
+
+    implementation fileTree(dir: 'libs', include: ['*.jar'])
+    implementation files('libs/tscsdk.jar')
+
+
+
+    implementation 'androidx.constraintlayout:constraintlayout:1.1.3'
+
+//    implementation 'com.ajts.androidmads.SQLite2Excel:library:1.0.4'
+//
+    implementation 'androidx.appcompat:appcompat:1.0.2'
+    implementation 'com.google.android.material:material:1.1.0-alpha05'
+    implementation 'androidx.legacy:legacy-support-v4:1.0.0'
+    implementation 'androidx.recyclerview:recyclerview:1.0.0'
+//
+    implementation 'com.google.code.gson:gson:2.8.4'
+    testImplementation 'junit:junit:4.12'
+
+    androidTestImplementation 'androidx.test:runner:1.1.1'
+
+    androidTestImplementation 'androidx.test.espresso:espresso-core:3.1.1'
+//
+//    implementation "org.jetbrains.kotlin:kotlin-stdlib-jdk7:1.8.0"
+
+//    implementation 'androidx.core:core-ktx:1.9.0'
+//    implementation 'androidx.appcompat:appcompat:1.6.1'
+
+
+    implementation 'com.intuit.sdp:sdp-android:1.0.5'
+
+    implementation 'io.github.medyo:android-about-page:2.0.0'
+    implementation 'com.android.support:multidex:1.0.3'
+
+
+    //Open CSV
+    implementation 'com.opencsv:opencsv:5.6'
+
+    //Coroutines
+    implementation("org.jetbrains.kotlinx:kotlinx-coroutines-core:1.6.4")
+//
+    //LifeCycleScope
+    implementation("androidx.lifecycle:lifecycle-runtime-ktx:2.6.1")
+
+    //Fast Excel
+//    implementation 'org.dhatim:fastexcel:0.15.3'
+//    implementation 'org.dhatim:fastexcel-reader:0.15.3'
+//    implementation 'javax.xml.stream:stax-api:1.0-2'
+
+    implementation 'org.apache.poi:poi:5.2.3' // Use the latest version
+    implementation 'org.apache.poi:poi-ooxml:5.2.3'
+
+\
+
+
+
+}

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <TextView
+        android:layout_marginTop="10dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Import CSV"
+        android:textColor="@color/md_black"
+        android:layout_gravity="center"
+        android:textSize="@dimen/_30sdp"/>
+
+    <TextView
+        android:id="@+id/textview_status"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="15dp"
+        android:text="Importing ..."
+        android:textColor="@color/md_blue_600"
+        android:layout_gravity="center"
+        android:textSize="@dimen/_18sdp"/>
+
+    <ProgressBar
+        android:id="@+id/progressBar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="10dp"
+        style="@style/Widget.AppCompat.ProgressBar.Horizontal"
+        android:max="100"
+        android:progress="0" />
+
+    <TextView
+        android:id="@+id/textview_pg"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="0%"
+        android:layout_gravity="center"
+        android:textColor="@color/md_green_800"/>
+
+    <Button
+        android:id="@+id/button_ok"
+        android:layout_width="100dp"
+        android:layout_height="40dp"
+        android:layout_gravity="center"
+        android:text="OK"
+        android:textColor="@color/md_white_1000"
+        android:backgroundTint="@color/md_blue_600"/>
+
+</LinearLayout>

@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".Hint">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_marginBottom="@dimen/_20sdp">
+
+        <TextView
+            android:layout_marginTop="@dimen/_10sdp"
+            android:layout_gravity="center_horizontal"
+            android:gravity="center_horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Import Hint"
+            android:textStyle="bold"
+            android:textSize="@dimen/_15sdp"
+            android:layout_marginBottom="@dimen/_10sdp"
+            tools:layout_editor_absoluteX="0dp"
+            tools:layout_editor_absoluteY="21dp"></TextView>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="@dimen/_12sdp"
+            android:text="1. Click Select  File and choose .csv"
+            tools:layout_editor_absoluteX="0dp"
+            tools:layout_editor_absoluteY="90dp">
+
+        </TextView>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="2. Click Import  Button "
+            tools:layout_editor_absoluteX="0dp"
+            android:textSize="@dimen/_12sdp"
+            tools:layout_editor_absoluteY="129dp">
+
+        </TextView>
+
+
+
+    </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/_10sdp"
+                android:gravity="center_horizontal"
+                android:text="Password file"
+                android:textSize="@dimen/_15sdp"
+                android:textStyle="bold"
+                tools:layout_editor_absoluteX="0dp"
+                tools:layout_editor_absoluteY="212dp">
+
+            </TextView>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="In this application, you can import .csv for password"
+                android:textSize="@dimen/_12sdp"
+                tools:layout_editor_absoluteX="0dp"
+                tools:layout_editor_absoluteY="248dp">
+
+            </TextView>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="1. Import Fixed Column password file (Column Length)"
+                android:textSize="@dimen/_13sdp"
+                android:textStyle="bold"
+                tools:layout_editor_absoluteX="0dp"
+                tools:layout_editor_absoluteY="314dp"></TextView>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Barcode - 18"
+                android:textSize="@dimen/_12sdp"
+                tools:layout_editor_absoluteX="0dp"
+                tools:layout_editor_absoluteY="343dp"></TextView>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Itemcode - 18"
+                android:textSize="@dimen/_12sdp"
+                tools:layout_editor_absoluteX="0dp"
+                tools:layout_editor_absoluteY="373dp"></TextView>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="OnHand_qty - 6"
+                android:textSize="@dimen/_12sdp"
+                tools:layout_editor_absoluteX="0dp"
+                tools:layout_editor_absoluteY="472dp"></TextView>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Price - 10"
+                android:textSize="@dimen/_12sdp"
+                tools:layout_editor_absoluteX="0dp"
+                tools:layout_editor_absoluteY="438dp"></TextView>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Description - 50"
+                android:textSize="@dimen/_12sdp"
+                tools:layout_editor_absoluteX="0dp"
+                tools:layout_editor_absoluteY="405dp"></TextView>
+
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="2.Export txt file format"
+                android:textSize="@dimen/_13sdp"
+                android:textStyle="bold"></TextView>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Barcode - 18"
+                android:textSize="@dimen/_12sdp"></TextView>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Itemcode - 18"
+                android:textSize="@dimen/_12sdp"></TextView>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Scanned_qty - 18"
+                android:textSize="@dimen/_12sdp"></TextView>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Location - 18"
+                android:textSize="@dimen/_12sdp"></TextView>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Branch - 18"
+                android:textSize="@dimen/_12sdp"></TextView>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Date - 18"
+                android:textSize="@dimen/_12sdp"></TextView>
+        </LinearLayout>
+</LinearLayout>
+
+</ScrollView>

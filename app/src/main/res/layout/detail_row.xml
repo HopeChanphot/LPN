@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_gravity="center_horizontal|center_vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_gravity="center_horizontal|center_vertical"
+        android:paddingLeft="5dp"
+        android:paddingRight="5dp"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:id="@+id/detail_id"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_40sdp"
+            android:layout_weight="1.5"
+            android:gravity="center_vertical|left"
+            android:hint="12345678901234"
+            android:paddingLeft="1dp"
+            android:textSize="16sp" />
+        <TextView android:layout_width="0dp"
+            android:id="@+id/detail_qty"
+            android:layout_weight="0.2"
+            android:hint="10000"
+            android:textSize="16sp"
+            android:paddingLeft="3dp"
+            android:gravity="center_vertical|left"
+            android:layout_height="@dimen/_40sdp"/>
+        <!--        <Button android:layout_width="fill_parent"-->
+        <!--                android:layout_marginLeft="10dp"-->
+        <!--                android:layout_weight="1.19"-->
+        <!--                android:background="@drawable/ic_edit"-->
+        <!--                android:layout_gravity="center_horizontal|center_vertical"-->
+        <!--                android:id="@+id/btn_detail"-->
+        <!--                android:padding="3dp"-->
+        <!--                android:gravity="center_vertical|center_horizontal"-->
+        <!--                android:layout_height="38dp"/>-->
+        <Button
+            android:id="@+id/btn_delete"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_gravity="center_horizontal|center_vertical"
+            android:layout_marginLeft="0dp"
+            android:background="@drawable/ic_delete"
+            android:gravity="center_vertical|center_horizontal"
+            android:padding="1dp" />
+
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/dinfo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingLeft="8dp"
+        android:textSize="16sp"
+        android:text="TextView"
+        android:visibility="visible" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="2dp"
+        android:background="@color/md_blue_100" />
+
+</LinearLayout>
